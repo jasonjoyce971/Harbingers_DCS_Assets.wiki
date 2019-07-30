@@ -14,8 +14,11 @@ The overlay shows the radios present on the aircraft and the frequencies they ar
 
 As an example:
 In a Hornet I tune Radio 1 to the Combined Air Net and Radio 2 to my flight net.
+
 To speak on the air net I must first select Radio 1 then hold PTT.
+
 If I then wish to speak on Radio 2 I must first select Radio 2 with the relevant keybind.
+
 If I do not switch the radio I will continue to broadcast on Radio 1.
 
 Alternatively SRS can be used in External AWACS Mode (EAM) which allows you to operate as AWACS/GCI. In this mode you don't set your radios in game but rather through the SRS overlay. You can allocate up to 10 different frequencies and broadcasting is the same as above. You can also simultaneously broadcast across all frequencies. EAM will also be the radio system used by any Combined Arms JTAC or Commanders.
