@@ -8,6 +8,7 @@ Pre-defined Units:
 * Dodge - F/A-18C SEAD flight operating from the USS John C Stennis. Designed as our primary SEAD/Strike asset
 * Ford - AV-8b CAS flight operating from the USS Tarawa. Designed as a reserve strike asset
 * Chevy - Su-33 Fighter Sweep flight operating from the Admiral Kuznetzov. Designed as our tactical reserve flight
+* Uzi - Su-25T SEAD flight operating from any forward airbase. Reserve SEAD/Strike flight for newcomers
 * Darkstar - E-2D AWACS flight operating from the USS John C Stennis. Our AWACS cover
 * Texaco - S-3B Tanker flight operating from the USS John C Stennis. Operating at 12000ft as our recovery tanker
 * Arco - S-3B AO Tanker flight operating from the USS John C Stennis. Designed to operate close to the AO at 14000
