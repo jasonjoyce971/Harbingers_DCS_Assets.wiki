@@ -2,7 +2,7 @@
 
 **DCS Simple Radio Standalone**
 
-DCS SRS is the standalone radio realism mod for DCS and is to be used in all operations. To install DCS SRS you must download the installer from [HERE](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) and follow the prompts.
+DCS SRS is the standalone radio realism mod for DCS and is to be used in all operations. To install DCS SRS you must download the installer from [HERE](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases/latest) and follow the prompts.
 
 Once installed the client should be configured to suite your needs. As a minimum you should have keybindings for at least 3 radios and push to talk.
 
