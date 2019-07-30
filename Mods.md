@@ -1,7 +1,5 @@
 # Required or Recommended Mods
 
-============================================================
-
 **DCS Simple Radio Standalone**
 
 DCS SRS is the standalone radio realism mod for DCS and is to be used in all operations. To install DCS SRS you must download the installer from [https://github.com/ciribob/DCS-SimpleRadioStandalone/releases](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) and follow the prompts.
@@ -24,7 +22,7 @@ Alternatively SRS can be used in External AWACS Mode (EAM) which allows you to o
 
 Note that DCS SRS is completely stand alone and does not require Teamspeak to work.
 
-=======================================================================================================================
+============================================================
  
 **476 Range Targets**
 
@@ -32,7 +30,7 @@ The Range Targets package from the 476th Virtual Fighter Group is a collection o
 
 Files and installation instructions are available here: [http://www.476vfightergroup.com/downloads.php?do=file&id=287](http://www.476vfightergroup.com/downloads.php?do=file&id=287)
 
-=======================================================================================================================
+============================================================
 
 **Tacview**
 
@@ -40,7 +38,7 @@ Tacview is a stand alone program that records and tracks sessions in DCS and all
 
 Please note the site does offer a "pro" version that requires payment but the free version is just fine for our purposes.
 
-========================================================================================================================
+============================================================
 
 **Harbingers Skin Set**
 
@@ -50,7 +48,7 @@ As time goes on these could be further expanded to include callsigns, kill marki
 
 The current set is available here: [https://drive.google.com/open?id=1VBn-orIx9nJjV6DoBr0KLRz1qGbH3-z8](https://drive.google.com/open?id=1VBn-orIx9nJjV6DoBr0KLRz1qGbH3-z8)
 
-========================================================================================================================
+============================================================
 
 **VFA-113 PLAT CAM**
 
@@ -60,7 +58,7 @@ The camera itself takes very little in the way of configuration but you must pay
 
 Current version is available here: [http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
 
-=========================================================================================================================
+============================================================
 
 **VFA-113 Stennis Deck Paint**
 
@@ -70,7 +68,7 @@ The upgraded textures feature darker tire marks to make spotting the wires easie
 
 Current version is available here: [http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
 
-=========================================================================================================================
+============================================================
 
 **Su-33 English Cockpit**
 
@@ -78,4 +76,4 @@ If you're struggling to get to grips with the interior of the Su-33 there is a b
 
 Available from the DCS User Files here: [https://www.digitalcombatsimulator.com/en/files/1286614/](https://www.digitalcombatsimulator.com/en/files/1286614/)
 
-=========================================================================================================================
+============================================================
