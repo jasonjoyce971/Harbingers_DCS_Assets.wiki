@@ -2,7 +2,7 @@
 
 **DCS Simple Radio Standalone**
 
-DCS SRS is the standalone radio realism mod for DCS and is to be used in all operations. To install DCS SRS you must download the installer from [https://github.com/ciribob/DCS-SimpleRadioStandalone/releases](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) and follow the prompts.
+DCS SRS is the standalone radio realism mod for DCS and is to be used in all operations. To install DCS SRS you must download the installer from [HERE](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases) and follow the prompts.
 
 Once installed the client should be configured to suite your needs. As a minimum you should have keybindings for at least 3 radios and push to talk.
 
@@ -28,13 +28,13 @@ Note that DCS SRS is completely stand alone and does not require Teamspeak to wo
 
 The Range Targets package from the 476th Virtual Fighter Group is a collection of custom made range targets used by the 476th on their NTTR training map. They are also used on the Harbingers training ground and are required for certain exercises.
 
-Files and installation instructions are available here: [http://www.476vfightergroup.com/downloads.php?do=file&id=287](http://www.476vfightergroup.com/downloads.php?do=file&id=287)
+Files and installation instructions are available [HERE](http://www.476vfightergroup.com/downloads.php?do=file&id=287)
 
 ============================================================
 
 **Tacview**
 
-Tacview is a stand alone program that records and tracks sessions in DCS and allows you to play them back later to see what was going on where and when. It is an indispensable tool for after action reviews which will help you learn the intricacies of your chosen role. It can be downloaded here: [https://www.tacview.net/product/about/en/](https://www.tacview.net/product/about/en/)
+Tacview is a stand alone program that records and tracks sessions in DCS and allows you to play them back later to see what was going on where and when. It is an indispensable tool for after action reviews which will help you learn the intricacies of your chosen role. It can be downloaded [HERE](https://www.tacview.net/product/about/en/)
 
 Please note the site does offer a "pro" version that requires payment but the free version is just fine for our purposes.
 
@@ -46,7 +46,7 @@ Get your squadron pride on with our in house aircraft markings. Currently the se
 
 As time goes on these could be further expanded to include callsigns, kill markings or other requests/suggestions.
 
-The current set is available here: [https://drive.google.com/open?id=1VBn-orIx9nJjV6DoBr0KLRz1qGbH3-z8](https://drive.google.com/open?id=1VBn-orIx9nJjV6DoBr0KLRz1qGbH3-z8)
+The current set is available [HERE](https://drive.google.com/open?id=1VBn-orIx9nJjV6DoBr0KLRz1qGbH3-z8)
 
 ============================================================
 
@@ -56,7 +56,7 @@ The now famous PLAT CAM mod from the Stingers. Anyone wishing to take on the rol
 
 The camera itself takes very little in the way of configuration but you must pay attention to the version you install as it will dictate what you see.
 
-Current version is available here: [http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
+Current version is available [HERE](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
 
 ============================================================
 
@@ -66,7 +66,7 @@ Connected to the PLAT CAM mod, the Stingers also added a repaint of the Stennis 
 
 The upgraded textures feature darker tire marks to make spotting the wires easier and a number display that shows the wire you caught after you come to a stop. Very handy for improving your recoveries.
 
-Current version is available here: [http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
+Current version is available [HERE](http://www.users.on.net/~jase_ash/http:/www.users.on.net/~jase_ash/index.html)
 
 ============================================================
 
@@ -74,6 +74,6 @@ Current version is available here: [http://www.users.on.net/~jase_ash/http:/www.
 
 If you're struggling to get to grips with the interior of the Su-33 there is a brilliant mod available that converts the cockpit interior to English. Loads of tweaks have been made to make the interior easier to understand for those that don't read Russian. It should be noted though that this is purely cosmetic.
 
-Available from the DCS User Files here: [https://www.digitalcombatsimulator.com/en/files/1286614/](https://www.digitalcombatsimulator.com/en/files/1286614/)
+Available from the DCS User Files [HERE](https://www.digitalcombatsimulator.com/en/files/1286614/)
 
 ============================================================
