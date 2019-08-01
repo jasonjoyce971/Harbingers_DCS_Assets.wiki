@@ -8,4 +8,5 @@ containing mission creation guides, SOPs and basic tutoring material.
 [Mods](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/Mods)  
 [Flight Roles](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/Flight-Roles)  
 [ME Template](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/ME-Template)  
-[VFR and CASE 1 Traffic Procedures](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/VFR-and-CASE-1-Traffic-Procedures)
+[VFR and CASE 1 Traffic Procedures](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/VFR-and-CASE-1-Traffic-Procedures)  
+[IFR and CASE 3 Traffic Procedures](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/IFR-and-CASE-3-Traffic-Procedures)
