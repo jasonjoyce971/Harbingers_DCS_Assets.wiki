@@ -80,3 +80,11 @@ If you're struggling to get to grips with the interior of the Su-33 there is a b
 Available from the DCS User Files [HERE](https://www.digitalcombatsimulator.com/en/files/1286614/)
 
 ============================================================
+
+**Su-25T English Cockpit**
+
+If you're struggling to get to grips with the interior of the Su-25T there is a brilliant mod available that converts the cockpit interior to English. Loads of tweaks have been made to make the interior easier to understand for those that don't read Russian. It should be noted though that this is purely cosmetic.
+
+Available from the DCS User Files [HERE](https://www.digitalcombatsimulator.com/en/files/722567/)
+
+============================================================
