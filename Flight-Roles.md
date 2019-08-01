@@ -8,7 +8,7 @@ Colt flight is the fleet F-14B flight and is responsible for fleet defence, CAP 
 
 ## Dodge
 
-Dodge flight is the fleet F/A-18C flight and is responsible for SEAD and BAI tasks. It is also capable of CAS tasks using rockets and bombs and can support Colt in GCI tasks using dedicated A2A pylons.
+Dodge flight is the fleet F/A-18C flight and is responsible for SEAD and BAI tasks. It is also capable of CAS tasks using rockets and bombs and can support Colt in GCI tasks using dedicated A2A pylons. Finally Dodge is our primary anti-ship asset for those missions that require it.
 
 ## Chevy
 
@@ -16,8 +16,8 @@ Chevy flight is the fleet Su-33 flight and is responsible for CAS tasks. It is a
 
 ## Ford
 
-Ford flight is the fleet AV-8b flight and is the tactical strike reserve. Ford is a dedicated strike or CAS platform intended to work in collaboration with USMC ground units or special forces.
+Ford flight is the fleet AV-8b flight and is the tactical strike reserve. Ford is a dedicated strike or CAS platform intended to work in collaboration with USMC ground units or special forces. Ford is also capable of anti-ship strikes when needed.
 
 ## Uzi
 
-Uzi flight is the land based Su-25T flight and is the entry point for most pilots. Uzi is a dedicated ground strike asset that is also capable of supporting Dodge in the SEAD role.
+Uzi flight is the land based Su-25T flight and is the entry point for most pilots. Uzi is a dedicated ground strike asset that is also capable of supporting Dodge in the SEAD role. Uzi is also capable of anti-ship strikes in support of Dodge.
