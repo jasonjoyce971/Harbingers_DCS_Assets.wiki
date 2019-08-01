@@ -7,3 +7,4 @@ containing mission creation guides, SOPs and basic tutoring material.
 
 [MODS](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/Mods)  
 [ME Template](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/ME-Template)
+[VFR and CASE 1 Traffic Procedures](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/wiki/VFR-and-CASE-1-Traffic-Procedures)
