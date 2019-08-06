@@ -11,8 +11,8 @@ Pre-defined Units:
 * Uzi - Su-25T SEAD flight operating from any forward airbase. Reserve SEAD/Strike flight for newcomers
 * Darkstar - E-2D AWACS flight operating from the USS John C Stennis. Our AWACS cover
 * Texaco - S-3B Tanker flight operating from the USS John C Stennis. Operating at 12000ft as our recovery tanker
-* Arco - S-3B AO Tanker flight operating from the USS John C Stennis. Designed to operate close to the AO at 14000
-* Shell - S-3B AO Tanker flight operating from the USS John C Stennis. Designed to operate close to the AO at 16000
+* Arco - KC-135MPRS AO Tanker flight that starts airborne. Designed to operate close to the AO at 14000
+* Shell - KC-135MPRS AO Tanker flight that starts airborne. Designed to operate close to the AO at 16000
 
 The current version of the template is available in the downloads section of this github repo [HERE](https://github.com/jasonjoyce971/Harbingers_DCS_Assets/tree/master/Downloads)
 
