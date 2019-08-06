@@ -9,6 +9,9 @@ CASE = Carrier Approach Restrictions. The number dictates the restriction:
 * 2 = Short Pattern Approved after Full Pattern approach  
 * 3 = Full Pattern only due to limited visibility
 
+## M  
+Mother = Navy Jargon nickname for the aircraft carrier you operate from
+
 ## O  
 Okta = Unit of measure of cloud cover ranging from 0 (clear) to 8 (fully overcast)
 
