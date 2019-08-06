@@ -13,7 +13,7 @@ Flight formation take off from the USS John C Stennis will take the form of "odd
 
 Flight formation take off from the USS Tarawa will take the form of "follow the leader". In this case the flight lead will depart first then number 2 and so on as the planes should be parked in sequential order on the runway. Each plane will commence take off run 5 seconds after the previous plane has cleared the deck and reported positive rate. This is to prevent pilot error in STOVL operation causing the problems for the following pilot.
 
-Flight formation take off from the Admiral Kuznetzov will be identical to the USS Tarawa. This will prevent any pilot error in STOBAR operations from impeding the following plane.
+Flight formation take off from the Admiral Kuznetzov will be identical to the USS Tarawa. This will prevent any pilot error in STOBAR operations from impeding the following plane. Take Off order in this case will be position 1 (short ramp starboard side), position 2 (short ramp port side) then finally position 3 (long ramp).
 
 CASE 1 and CASE 2 landings apply during daylight hours and VFR conditions. The actual CASE used is dictated by specific values for ceiling (how low the bottom of any cloud layer is) and visibility (how far you can physically see). If the cloud gets too low or your visibility is limited (by cloud or fog for example) then you could be called to make a CASE 2 landing or even degrade to a CASE 3 (covered in it's own page).
 
