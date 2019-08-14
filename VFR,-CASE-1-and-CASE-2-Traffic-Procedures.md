@@ -32,6 +32,34 @@ Pilots operating from US Ships will now follow their assigned approach heading u
 
 Obviously apply some common sense. Appraise your approach heading and adjust to enter the pattern at the easiest and earliest position.
 
+## CASE 1 OVERHEAD PATTERN
+
+As you reach position 3 stack 2 (2000ft or bottom), it is your turn to commence your landing approach.
+
+You must first check if the deck is busy. If there are aircraft from the preceding flight still on their approach you will "fly the spin". This means you will maintain 1200ft and fly a 45 degree bank complete turn to the left. This will delay your approach and give the guys ahead the time they need to land.
+
+If you reach position 3 stack 2 and there are aircraft in the spin, you must delay your commence and hold in stack 2 until the spin is clear.
+
+Once clear you will extend your downwind from position 3 and begin an arc turn to the left maintaining 3 miles from mother until you intercept the TACAN BRC radial. You now turn to BRC and enter the overhead pattern:
+
+* BRC Heading passing down the starboard side of mother
+* Airspeed < 350kts
+* 600-800ft BARO
+
+You will hold this attitude until 1nm ahead of mother. At this point you will perform a 45-60 bank left turn and deploy speed brakes. You will pull enough G in the turn to roll out 1.2-1.5nm off the BRC radial on BRC reverse heading (usually holding a G level of 10% of airspeed will give you a good turn i.e 350kts = 3.5G). Lower full flaps, landing gear and tail hook as soon as you are able.
+
+If flying as part of a flight, subsequent planes will perform their brake turns 30 seconds after the pilot ahead.
+
+As you fly the downwind slow down and adopt "on speed AoA" in preparation for turning on final.
+
+Pay attention to the ship deck. Once the round-down becomes visible (mother at roughly 8 o clock) begin a 30 degree bank left turn and begin to descend. At 90 degrees through the turn look to the carrier and adjust your bank angle to roll out lined up for landing. Using ICLS/AWLS is highly recommended especially for newer pilots as it will help you gauge your line up and descent rate.
+
+Fly the final and land.
+
+In the event of a missed approach, bolter or wave off, climb to 800ft and make a 30 degree left turn to re-enter the pattern on the downwind.
+
+In the event of bingo, fly the departure pattern and contact the recovery tanker.
+
 ## RUSSIAN ARRIVALS
 
 Pilots operating from the Admiral Kuznetzov will follow the return flight path. There must be a minimum of 60 seconds between commencing aircraft. If within 60 seconds of the aircraft ahead you will cross the return point then carry out a 45 degree bank turn away from the carrier until lined up with the ILS. This will give you the required delay.
