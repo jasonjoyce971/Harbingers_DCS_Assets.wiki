@@ -6,10 +6,10 @@ VFR operations offer the widest freedom for tactical choice to the pilot. You ar
 
 Departures in VFR conditions are pretty simple. When launching the pilot will follow these restrictions:  
 * Altitude no higher than 500ft (150m) Radar
-* Airspeed no faster than 350kts (400kph)
+* Airspeed no faster than 350kts (650kph)
 * Heading as BRC for mother 
 
-These restrictions apply until a minimum of 7 miles (11km) from mother.
+These restrictions apply until a minimum of 7 miles (13km) from mother.
 
 Flight formation take off from the USS John C Stennis will take the form of "odds and evens". This means that each flight member uses the catapult of their position in the flight. Leader is 1, number 2 is catapult 2 and so on. This will put a plane on each catapult. The odd numbered catapults will fire as close to simultaneously as possible. 5 seconds after the odds clear the deck, the evens will fire. This will get all planes airborne within close proximity to each other ready to form up. For 2 ship flights, catapults 1 and 3 will be used and the pair will launch together.
 
