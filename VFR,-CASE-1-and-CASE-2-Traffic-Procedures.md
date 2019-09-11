@@ -66,4 +66,6 @@ Pilots operating from the Admiral Kuznetzov will follow the return flight path. 
 
 ## SHORE ARRIVALS
 
+In VFR conditions shore arrivals will be exactly the same as shipboard arrivals for both US and Russian variants.
+
 ## ROTARY ARRIVALS
